@@ -1,4 +1,5 @@
-streamlit
-akshare
-numpy
-pandas
+streamlit>=1.28
+pandas>=2.0
+numpy>=1.24
+akshare>=1.12
+plotly>=5.17
